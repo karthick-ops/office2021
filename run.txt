@@ -1,0 +1,3 @@
+cd C:\office2021
+setup.exe /configure configuration-Office2021Enterprise.xml
+activation cd: irm https://get.activated.win | iex
